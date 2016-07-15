@@ -13,6 +13,6 @@ Now you can start the client by double clicking the `start.bat` file.
 ## Setup the server
 Unpack the pre-built package to a location of your choice and navigate to `tools\extractor`. Copy the content of the folder in your S4League client folder and start `DataExtractor.exe`
 
-After the extractor finishes there should be a folder named `data` move this folder to the `game` folder in your pre-built package folder. Now start Auth.exe inside the `auth` folder and Game.exe inside the `game` folder.
+After the extractor finishes there should be a folder named `data` move this folder to the `game` folder in your pre-built package folder. Now start Auth.exe(as **administrator**) inside the `auth` folder and Game.exe inside the `game` folder.
 
 The server creates accounts as you login(password is ignored) by default.
